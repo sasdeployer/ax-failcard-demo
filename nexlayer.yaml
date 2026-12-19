@@ -1,0 +1,12 @@
+application:
+  name: ax-failcard-demo
+  pods:
+    - name: app
+      image: "registry.nexlayer.io/user_01kdnssb5ktgqr1mawtnz48s00/ax-failcard-demo:1a28f9885eb"
+      path: /
+      servicePorts:
+        - 3000
+      vars:
+        NODE_ENV: production
+        PORT: "3000"
+        HOSTNAME: 0.0.0.0
